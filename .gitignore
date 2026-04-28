@@ -1,0 +1,48 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vs/
+*.DotSettings.user
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+artifacts/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/
+project.lock.json
+project.fragment.lock.json
+
+## IDE
+.vs/
+.vscode/.ropeproject
+*.sln.docstates
+.idea/
+
+## Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+## OS
+Thumbs.db
+.DS_Store
+
+## Secrets
+*.pfx
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+## Local task notes (not part of the codebase)
+tasks/
